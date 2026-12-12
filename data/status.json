@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T17:08:53.382Z",
+  "checkedAt": "2026-12-12T03:44:11.392Z",
   "origin": "https://zy-research-lab-2jwhxpli.edgeone.dev",
   "results": [
     {
@@ -20,67 +20,67 @@
     {
       "route": "watchlist-daily",
       "status": "updated",
-      "publishedAt": "2026-12-11T17:08:13.303Z",
+      "publishedAt": "2026-12-12T03:43:20.370Z",
       "asOf": "2026-12-11"
     },
     {
       "route": "etf-rotation",
       "status": "updated",
-      "publishedAt": "2026-12-11T17:08:13.740Z",
+      "publishedAt": "2026-12-12T03:43:20.370Z",
       "asOf": "2026-12-11"
     },
     {
       "route": "market-quotes",
       "status": "updated",
-      "publishedAt": "2026-12-11T17:08:14.123Z",
+      "publishedAt": "2026-12-12T03:43:23.492Z",
       "asOf": null
     },
     {
       "route": "turnover-estimate",
       "status": "updated",
-      "publishedAt": "2026-12-11T17:08:30.259Z",
+      "publishedAt": "2026-12-12T03:43:37.457Z",
       "asOf": "2026-12-11"
     },
     {
       "route": "index-candles/sh000300",
       "status": "updated",
-      "publishedAt": "2026-12-11T17:08:31.119Z",
-      "asOf": null
-    },
-    {
-      "route": "index-candles/sh000001",
-      "status": "updated",
-      "publishedAt": "2026-12-11T17:08:31.184Z",
-      "asOf": null
-    },
-    {
-      "route": "turnover-signal-log",
-      "status": "updated",
-      "publishedAt": "2026-12-11T17:08:31.332Z",
+      "publishedAt": "2026-12-12T03:43:38.928Z",
       "asOf": null
     },
     {
       "route": "publish-weekly-review",
       "status": "updated",
-      "publishedAt": "2026-12-11T17:08:31.391Z",
+      "publishedAt": "2026-12-12T03:43:38.951Z",
+      "asOf": null
+    },
+    {
+      "route": "turnover-signal-log",
+      "status": "updated",
+      "publishedAt": "2026-12-12T03:43:39.329Z",
+      "asOf": null
+    },
+    {
+      "route": "index-candles/sh000001",
+      "status": "updated",
+      "publishedAt": "2026-12-12T03:43:39.373Z",
       "asOf": null
     },
     {
       "route": "index-candles/sh000905",
       "status": "updated",
-      "publishedAt": "2026-12-11T17:08:32.120Z",
+      "publishedAt": "2026-12-12T03:43:40.728Z",
       "asOf": null
     },
     {
       "route": "index-candles/sh000688",
       "status": "updated",
-      "publishedAt": "2026-12-11T17:08:32.385Z",
+      "publishedAt": "2026-12-12T03:43:40.820Z",
       "asOf": null
     },
     {
       "route": "index-candles/sz399006",
       "status": "updated",
-      "publishedAt": "2026-12-11T17:08:32.463Z",
+      "publishedAt": "2026-12-12T03:43:40.857Z",
       "asOf": null
     },
     {
@@ -91,39 +91,39 @@
       "error": "TypeError: fetch failed"
     },
     {
-      "route": "market-history/sp500",
+      "route": "index-candles/usIXIC",
       "status": "updated",
-      "publishedAt": "2026-12-11T17:08:33.543Z",
+      "publishedAt": "2026-12-12T03:43:54.102Z",
       "asOf": null
     },
     {
-      "route": "index-candles/usIXIC",
+      "route": "market-history/sp500",
       "status": "updated",
-      "publishedAt": "2026-12-11T17:08:33.900Z",
+      "publishedAt": "2026-12-12T03:43:54.184Z",
       "asOf": null
     },
     {
       "route": "market-history/vix",
       "status": "updated",
-      "publishedAt": "2026-12-11T17:08:34.444Z",
+      "publishedAt": "2026-12-12T03:43:56.065Z",
       "asOf": null
     },
     {
       "route": "/research/review/2026-12-11",
       "status": "updated",
-      "publishedAt": "2026-12-11T17:08:53.382Z"
+      "publishedAt": "2026-12-12T03:44:11.391Z"
     },
     {
       "route": "etf-quality",
       "status": "updated",
-      "publishedAt": "2026-12-11T17:08:53.418Z",
+      "publishedAt": "2026-12-12T03:44:11.431Z",
       "asOf": "2026-12-11"
     },
     {
       "route": "market-history/cot",
       "status": "updated",
-      "publishedAt": "2026-12-11T17:08:53.418Z",
-      "asOf": "2026-12-01"
+      "publishedAt": "2026-12-12T03:44:11.431Z",
+      "asOf": "2026-12-08"
     }
   ]
 }
