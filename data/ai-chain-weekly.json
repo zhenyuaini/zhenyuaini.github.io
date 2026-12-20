@@ -2,6 +2,155 @@
   "version": 1,
   "history": [
     {
+      "asOf": "2026-12-21",
+      "start": "2026-12-14",
+      "checkedAt": "2026-12-20T17:26:07.563Z",
+      "coverage": [
+        {
+          "id": "amzn",
+          "status": "已检索",
+          "detail": "已查 SEC 近期申报目录。",
+          "events": []
+        },
+        {
+          "id": "googl",
+          "status": "已检索",
+          "detail": "已查 SEC 近期申报目录。",
+          "events": []
+        },
+        {
+          "id": "msft",
+          "status": "已检索",
+          "detail": "已查 SEC 近期申报目录。",
+          "events": []
+        },
+        {
+          "id": "meta",
+          "status": "已检索",
+          "detail": "已查 SEC 近期申报目录。",
+          "events": []
+        },
+        {
+          "id": "orcl",
+          "status": "已检索",
+          "detail": "已核对 SEC 报表现金流字段。其余公告内容待判读。",
+          "events": [
+            {
+              "date": "2026-12-15",
+              "title": "10-Q 定期报告",
+              "href": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+              "reviewed": false
+            },
+            {
+              "date": "2026-12-14",
+              "title": "8-K · 事项 2.02,8.01,9.01",
+              "href": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/0001193125-26-495937-index.htm",
+              "reviewed": false
+            }
+          ]
+        },
+        {
+          "id": "crwv",
+          "status": "已检索",
+          "detail": "已查 SEC 近期申报目录。",
+          "events": [
+            {
+              "date": "2026-12-14",
+              "title": "8-K · 事项 1.01,2.03,7.01,9.01",
+              "href": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/0001769628-26-000496-index.htm",
+              "reviewed": false
+            }
+          ]
+        },
+        {
+          "id": "tfc",
+          "status": "已检索",
+          "detail": "已查巨潮资讯公告目录。新公告正文待判读。",
+          "events": [
+            {
+              "href": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730653.PDF",
+              "date": "2026-12-16",
+              "title": "投资者关系活动记录表",
+              "reviewed": false
+            }
+          ]
+        },
+        {
+          "id": "wus",
+          "status": "已检索",
+          "detail": "已查巨潮资讯公告目录。新公告正文待判读。",
+          "events": [
+            {
+              "href": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225729797.PDF",
+              "date": "2026-12-17",
+              "title": "投资者活动关系记录表",
+              "reviewed": false
+            },
+            {
+              "href": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225727088.PDF",
+              "date": "2026-12-16",
+              "title": "投资者活动关系记录表",
+              "reviewed": false
+            }
+          ]
+        }
+      ],
+      "market": {
+        "start": "2026-12-04",
+        "end": "2026-12-18",
+        "sox": 8.89,
+        "broad": 0.06,
+        "soxUrl": "https://finance.yahoo.com/quote/%5ESOX/history/",
+        "broadUrl": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+      },
+      "metrics": {
+        "amzn": {},
+        "googl": {},
+        "msft": {},
+        "meta": {},
+        "orcl": {
+          "capex": [
+            {
+              "text": "593.24 亿美元",
+              "kind": "实绩",
+              "date": "2026-12-15",
+              "detail": "2026-06-01 至 2026-11-30 · 财年累计 · 集团固定资产购置现金支出 · 不含未付租赁",
+              "href": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+              "label": "SEC 10-Q"
+            }
+          ],
+          "cash": [
+            {
+              "text": "295.1 亿美元",
+              "kind": "实绩",
+              "date": "2026-12-15",
+              "detail": "2026-06-01 至 2026-11-30 · 财年累计 · 集团经营现金流 · 项目回款未单列",
+              "href": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+              "label": "SEC 10-Q"
+            }
+          ]
+        },
+        "crwv": {},
+        "tfc": {},
+        "wus": {}
+      },
+      "signals": {
+        "lead": "delay",
+        "demand": 0,
+        "delays": 1,
+        "marketPressure": false,
+        "evidence": [
+          {
+            "name": "微软",
+            "kind": "delay",
+            "label": "部分第三方产能交付后移",
+            "date": "2026-10-28",
+            "href": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1"
+          }
+        ]
+      }
+    },
+    {
       "asOf": "2026-12-14",
       "start": "2026-12-07",
       "checkedAt": "2026-12-14T03:53:01.773Z",
