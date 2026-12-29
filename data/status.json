@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T08:49:58.686Z",
+  "checkedAt": "2026-12-29T20:28:28.039Z",
   "origin": "https://zy-research-lab-2jwhxpli.edgeone.dev",
   "results": [
     {
@@ -30,108 +30,108 @@
     {
       "route": "market-quotes",
       "status": "updated",
-      "publishedAt": "2026-12-29T08:49:15.184Z",
+      "publishedAt": "2026-12-29T20:27:57.185Z",
       "asOf": null
     },
     {
       "route": "etf-rotation",
       "status": "updated",
-      "publishedAt": "2026-12-29T08:49:16.039Z",
+      "publishedAt": "2026-12-29T20:27:57.247Z",
       "asOf": "2026-12-29"
     },
     {
       "route": "watchlist-daily",
       "status": "updated",
-      "publishedAt": "2026-12-29T08:49:16.271Z",
+      "publishedAt": "2026-12-29T20:27:57.366Z",
       "asOf": "2026-12-29"
     },
     {
       "route": "turnover-estimate",
       "status": "updated",
-      "publishedAt": "2026-12-29T08:49:33.158Z",
+      "publishedAt": "2026-12-29T20:28:08.673Z",
       "asOf": "2026-12-29"
-    },
-    {
-      "route": "turnover-signal-log",
-      "status": "updated",
-      "publishedAt": "2026-12-29T08:49:35.190Z",
-      "asOf": null
     },
     {
       "route": "index-candles/sh000300",
       "status": "updated",
-      "publishedAt": "2026-12-29T08:49:35.320Z",
+      "publishedAt": "2026-12-29T20:28:10.161Z",
       "asOf": null
     },
     {
       "route": "publish-weekly-review",
       "status": "updated",
-      "publishedAt": "2026-12-29T08:49:35.668Z",
+      "publishedAt": "2026-12-29T20:28:10.617Z",
+      "asOf": null
+    },
+    {
+      "route": "turnover-signal-log",
+      "status": "updated",
+      "publishedAt": "2026-12-29T20:28:10.760Z",
       "asOf": null
     },
     {
       "route": "index-candles/sh000001",
       "status": "updated",
-      "publishedAt": "2026-12-29T08:49:35.794Z",
+      "publishedAt": "2026-12-29T20:28:11.338Z",
       "asOf": null
     },
     {
       "route": "index-candles/sh000905",
       "status": "updated",
-      "publishedAt": "2026-12-29T08:49:36.436Z",
+      "publishedAt": "2026-12-29T20:28:11.971Z",
       "asOf": null
     },
     {
       "route": "index-candles/sh000688",
       "status": "updated",
-      "publishedAt": "2026-12-29T08:49:37.194Z",
+      "publishedAt": "2026-12-29T20:28:12.776Z",
       "asOf": null
     },
     {
       "route": "index-candles/sz399006",
       "status": "updated",
-      "publishedAt": "2026-12-29T08:49:37.871Z",
+      "publishedAt": "2026-12-29T20:28:12.813Z",
       "asOf": null
     },
     {
       "route": "index-candles/hkHSTECH",
       "status": "updated",
-      "publishedAt": "2026-12-29T08:49:38.355Z",
-      "asOf": null
-    },
-    {
-      "route": "market-history/vix",
-      "status": "updated",
-      "publishedAt": "2026-12-29T08:49:40.391Z",
-      "asOf": null
-    },
-    {
-      "route": "index-candles/usIXIC",
-      "status": "updated",
-      "publishedAt": "2026-12-29T08:49:40.430Z",
+      "publishedAt": "2026-12-29T20:28:13.300Z",
       "asOf": null
     },
     {
       "route": "market-history/sp500",
       "status": "updated",
-      "publishedAt": "2026-12-29T08:49:40.783Z",
+      "publishedAt": "2026-12-29T20:28:14.592Z",
+      "asOf": null
+    },
+    {
+      "route": "index-candles/usIXIC",
+      "status": "updated",
+      "publishedAt": "2026-12-29T20:28:14.670Z",
+      "asOf": null
+    },
+    {
+      "route": "market-history/vix",
+      "status": "updated",
+      "publishedAt": "2026-12-29T20:28:15.481Z",
       "asOf": null
     },
     {
       "route": "/research/review/2026-12-25",
       "status": "updated",
-      "publishedAt": "2026-12-29T08:49:58.686Z"
+      "publishedAt": "2026-12-29T20:28:28.038Z"
     },
     {
       "route": "etf-quality",
       "status": "updated",
-      "publishedAt": "2026-12-29T08:49:58.731Z",
+      "publishedAt": "2026-12-29T20:28:28.077Z",
       "asOf": "2026-12-29"
     },
     {
       "route": "market-history/cot",
       "status": "updated",
-      "publishedAt": "2026-12-29T08:49:58.731Z",
+      "publishedAt": "2026-12-29T20:28:28.077Z",
       "asOf": "2026-12-21"
     }
   ]
