@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T08:36:02.273Z",
+  "checkedAt": "2026-12-31T15:49:48.563Z",
   "origin": "https://zy-research-lab-2jwhxpli.edgeone.dev",
   "results": [
     {
@@ -28,12 +28,6 @@
       "publishedAt": "2026-12-25T08:06:02.919Z"
     },
     {
-      "route": "market-quotes",
-      "status": "updated",
-      "publishedAt": "2026-12-31T08:35:30.112Z",
-      "asOf": null
-    },
-    {
       "route": "etf-rotation",
       "status": "updated",
       "publishedAt": "2026-12-31T08:35:30.263Z",
@@ -43,12 +37,6 @@
       "route": "watchlist-daily",
       "status": "updated",
       "publishedAt": "2026-12-31T08:35:30.329Z",
-      "asOf": "2026-12-31"
-    },
-    {
-      "route": "turnover-estimate",
-      "status": "updated",
-      "publishedAt": "2026-12-31T08:35:41.656Z",
       "asOf": "2026-12-31"
     },
     {
@@ -67,12 +55,6 @@
       "route": "index-candles/sh000001",
       "status": "updated",
       "publishedAt": "2026-12-31T08:35:43.617Z",
-      "asOf": null
-    },
-    {
-      "route": "turnover-signal-log",
-      "status": "updated",
-      "publishedAt": "2026-12-31T08:35:44.076Z",
       "asOf": null
     },
     {
@@ -133,6 +115,24 @@
       "status": "updated",
       "publishedAt": "2026-12-31T08:36:02.312Z",
       "asOf": "2026-12-28"
+    },
+    {
+      "route": "turnover-signal-log",
+      "status": "updated",
+      "publishedAt": "2026-12-31T15:49:42.378Z",
+      "asOf": null
+    },
+    {
+      "route": "market-quotes",
+      "status": "updated",
+      "publishedAt": "2026-12-31T15:49:44.771Z",
+      "asOf": null
+    },
+    {
+      "route": "turnover-estimate",
+      "status": "updated",
+      "publishedAt": "2026-12-31T15:49:48.562Z",
+      "asOf": "2026-12-31"
     }
   ]
 }
